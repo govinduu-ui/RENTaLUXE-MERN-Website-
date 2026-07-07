@@ -1,0 +1,184 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Admin",
+      "email": "admin@rentaluxe.com",
+      "passwordHash": "admin123",
+      "role": "admin",
+      "createdAt": "2026-07-06T08:03:24.979Z"
+    },
+    {
+      "id": "user-001",
+      "name": "Test User",
+      "email": "testuser@gmail.com",
+      "passwordHash": "test123",
+      "role": "user",
+      "createdAt": "2026-07-06T08:03:24.979Z"
+    },
+    {
+      "id": "user-pxz4f57ld",
+      "name": "efkjwhi",
+      "email": "govindallu12@gmail.com",
+      "passwordHash": "social_google_fgjqib4o",
+      "role": "user",
+      "createdAt": "2026-07-07T04:31:16.523Z"
+    },
+    {
+      "id": "user-rjkv76war",
+      "name": "wefoiewh",
+      "email": "thtfhbfdh@gmail.com",
+      "passwordHash": "social_google_i29xy5un",
+      "role": "user",
+      "createdAt": "2026-07-07T04:46:17.423Z"
+    }
+  ],
+  "cars": [
+    {
+      "id": "car-1",
+      "name": "BMW M4",
+      "type": "Coupe",
+      "price": 12000,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "imageUrl": "https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&q=80&w=800",
+      "available": true,
+      "specs": [
+        "M TwinPower Turbo Inline 6-Cylinder",
+        "Adaptive M Suspension",
+        "Carbon Fiber Roof",
+        "Harman Kardon Surround Sound"
+      ]
+    },
+    {
+      "id": "car-2",
+      "name": "VW Polo GT",
+      "type": "Hatch",
+      "price": 4000,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "imageUrl": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=80&w=800",
+      "available": true,
+      "specs": [
+        "1.0L TSI Turbo Engine",
+        "7-Speed DSG Transmission",
+        "Sporty GT Styling",
+        "Agile City Performance"
+      ]
+    },
+    {
+      "id": "car-3",
+      "name": "Mercedes-AMG GT",
+      "type": "Luxury",
+      "price": 18000,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "imageUrl": "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&q=80&w=800",
+      "available": true,
+      "specs": [
+        "V8 Biturbo Engine",
+        "Carbon Fibre Chassis",
+        "AMG Performance Exhaust",
+        "Burmester Surround Sound"
+      ]
+    },
+    {
+      "id": "car-4",
+      "name": "Porsche Panamera",
+      "type": "Luxury",
+      "price": 16000,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "imageUrl": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800",
+      "available": true,
+      "specs": [
+        "Twin-Turbo V6",
+        "Adaptive Air Suspension",
+        "Porsche Active Aerodynamics",
+        "Sport Chrono Package"
+      ]
+    },
+    {
+      "id": "car-5",
+      "name": "Porsche 911 Carrera",
+      "type": "Luxury",
+      "price": 25000,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "imageUrl": "https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&q=80&w=800",
+      "available": true,
+      "specs": [
+        "Rear-Engine Layout",
+        "Sport Chrono Package",
+        "Active Aerodynamics",
+        "PCM Navigation"
+      ]
+    },
+    {
+      "id": "car-6",
+      "name": "Tesla Model S Plaid",
+      "type": "Luxury",
+      "price": 20000,
+      "transmission": "Automatic",
+      "fuel": "Electric",
+      "imageUrl": "https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&q=80&w=800",
+      "available": true,
+      "specs": [
+        "Tri-Motor AWD",
+        "1020 Horsepower",
+        "Yoke Steering Option",
+        "Autopilot Enabled"
+      ]
+    }
+  ],
+  "reservations": [
+    {
+      "id": "res-hrzf0lujw",
+      "carId": "car-1",
+      "userId": "user-pxz4f57ld",
+      "userName": "efkjwhi",
+      "userEmail": "govindallu12@gmail.com",
+      "startDate": "2026-07-08",
+      "endDate": "2026-07-16",
+      "totalCost": 96000,
+      "status": "Completed",
+      "customRequests": [
+        "GPS Navigation System (+₹250/day)",
+        "Full Insurance Collision Waiver (+₹500/day)"
+      ],
+      "createdAt": "2026-07-07T04:31:40.726Z"
+    },
+    {
+      "id": "res-cf0d9lq6a",
+      "carId": "car-1",
+      "userId": "user-pxz4f57ld",
+      "userName": "efkjwhi",
+      "userEmail": "govindallu12@gmail.com",
+      "startDate": "2026-07-09",
+      "endDate": "2026-07-11",
+      "totalCost": 24000,
+      "status": "Completed",
+      "customRequests": [
+        "GPS Navigation System (+₹250/day)",
+        "Full Insurance Collision Waiver (+₹500/day)"
+      ],
+      "createdAt": "2026-07-07T04:36:39.512Z"
+    },
+    {
+      "id": "res-hgbxas04w",
+      "carId": "car-1",
+      "userId": "user-rjkv76war",
+      "userName": "wefoiewh",
+      "userEmail": "thtfhbfdh@gmail.com",
+      "startDate": "2026-07-07",
+      "endDate": "2026-07-09",
+      "totalCost": 24000,
+      "status": "Pending",
+      "customRequests": [
+        "GPS Navigation System (+₹250/day)",
+        "Full Insurance Collision Waiver (+₹500/day)"
+      ],
+      "createdAt": "2026-07-07T04:46:44.383Z"
+    }
+  ]
+}
