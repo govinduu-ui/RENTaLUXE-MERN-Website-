@@ -2,35 +2,19 @@
   "users": [
     {
       "id": "user-admin",
-      "name": "Admin",
+      "name": "Admin Instructor",
       "email": "admin@rentaluxe.com",
       "passwordHash": "admin123",
       "role": "admin",
-      "createdAt": "2026-07-06T08:03:24.979Z"
+      "createdAt": "2026-07-09T12:59:23.391Z"
     },
     {
-      "id": "user-001",
-      "name": "Test User",
-      "email": "testuser@gmail.com",
-      "passwordHash": "test123",
+      "id": "user-student",
+      "name": "College Student",
+      "email": "student@rentaluxe.com",
+      "passwordHash": "student123",
       "role": "user",
-      "createdAt": "2026-07-06T08:03:24.979Z"
-    },
-    {
-      "id": "user-pxz4f57ld",
-      "name": "efkjwhi",
-      "email": "govindallu12@gmail.com",
-      "passwordHash": "social_google_fgjqib4o",
-      "role": "user",
-      "createdAt": "2026-07-07T04:31:16.523Z"
-    },
-    {
-      "id": "user-rjkv76war",
-      "name": "wefoiewh",
-      "email": "thtfhbfdh@gmail.com",
-      "passwordHash": "social_google_i29xy5un",
-      "role": "user",
-      "createdAt": "2026-07-07T04:46:17.423Z"
+      "createdAt": "2026-07-09T12:59:23.392Z"
     }
   ],
   "cars": [
@@ -69,7 +53,7 @@
     {
       "id": "car-3",
       "name": "Mercedes-AMG GT",
-      "type": "Luxury",
+      "type": "GT-Coupe",
       "price": 18000,
       "transmission": "Automatic",
       "fuel": "Petrol",
@@ -85,7 +69,7 @@
     {
       "id": "car-4",
       "name": "Porsche Panamera",
-      "type": "Luxury",
+      "type": "Sports-Coupe",
       "price": 16000,
       "transmission": "Automatic",
       "fuel": "Petrol",
@@ -101,7 +85,7 @@
     {
       "id": "car-5",
       "name": "Porsche 911 Carrera",
-      "type": "Luxury",
+      "type": "Coupe",
       "price": 25000,
       "transmission": "Automatic",
       "fuel": "Petrol",
@@ -117,7 +101,7 @@
     {
       "id": "car-6",
       "name": "Tesla Model S Plaid",
-      "type": "Luxury",
+      "type": "Sedan",
       "price": 20000,
       "transmission": "Automatic",
       "fuel": "Electric",
@@ -131,54 +115,5 @@
       ]
     }
   ],
-  "reservations": [
-    {
-      "id": "res-hrzf0lujw",
-      "carId": "car-1",
-      "userId": "user-pxz4f57ld",
-      "userName": "efkjwhi",
-      "userEmail": "govindallu12@gmail.com",
-      "startDate": "2026-07-08",
-      "endDate": "2026-07-16",
-      "totalCost": 96000,
-      "status": "Completed",
-      "customRequests": [
-        "GPS Navigation System (+₹250/day)",
-        "Full Insurance Collision Waiver (+₹500/day)"
-      ],
-      "createdAt": "2026-07-07T04:31:40.726Z"
-    },
-    {
-      "id": "res-cf0d9lq6a",
-      "carId": "car-1",
-      "userId": "user-pxz4f57ld",
-      "userName": "efkjwhi",
-      "userEmail": "govindallu12@gmail.com",
-      "startDate": "2026-07-09",
-      "endDate": "2026-07-11",
-      "totalCost": 24000,
-      "status": "Completed",
-      "customRequests": [
-        "GPS Navigation System (+₹250/day)",
-        "Full Insurance Collision Waiver (+₹500/day)"
-      ],
-      "createdAt": "2026-07-07T04:36:39.512Z"
-    },
-    {
-      "id": "res-hgbxas04w",
-      "carId": "car-1",
-      "userId": "user-rjkv76war",
-      "userName": "wefoiewh",
-      "userEmail": "thtfhbfdh@gmail.com",
-      "startDate": "2026-07-07",
-      "endDate": "2026-07-09",
-      "totalCost": 24000,
-      "status": "Pending",
-      "customRequests": [
-        "GPS Navigation System (+₹250/day)",
-        "Full Insurance Collision Waiver (+₹500/day)"
-      ],
-      "createdAt": "2026-07-07T04:46:44.383Z"
-    }
-  ]
+  "reservations": []
 }

@@ -366,7 +366,7 @@ class UnifiedDatabase {
   public isMongo = false;
 
   public async init() {
-    const mongoUri = process.env.MONGO_URI;
+    const mongoUri = process.env.MONGO_URI || process.env.MONGODB_URI;
     if (mongoUri) {
       try {
         console.log('Connecting to MongoDB...');
@@ -387,7 +387,7 @@ class UnifiedDatabase {
         localDb.resetToDefaults();
       }
     } else {
-      console.log('No MONGO_URI provided. Using Local JSON Database (db.json).');
+      console.log('No MONGO_URI or MONGODB_URI provided. Using Local JSON Database (db.json).');
       this.isMongo = false;
     }
   }

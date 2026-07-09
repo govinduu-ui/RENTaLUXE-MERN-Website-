@@ -1,9 +1,16 @@
 import express from 'express';
 import path from 'path';
 import { createServer as createViteServer } from 'vite';
+import dotenv from 'dotenv';
+import fs from 'fs';
 import { db } from './db.ts';
 
 async function startServer() {
+  let envPath = path.resolve(process.cwd(), '.env');
+  if (!fs.existsSync(envPath)) {
+    envPath = path.resolve(process.cwd(), '../.env');
+  }
+  dotenv.config({ path: envPath });
   await db.init();
 
   const app = express();
@@ -334,7 +341,7 @@ async function startServer() {
   app.get('/api/system/status', (req, res) => {
     res.json({
       databaseMode: db.isMongo ? 'MongoDB Atlas (Connected)' : 'Local File JSON (db.json Fallback)',
-      envVarDetected: !!process.env.MONGO_URI,
+      envVarDetected: !!(process.env.MONGO_URI || process.env.MONGODB_URI),
       serverTime: new Date().toISOString(),
       studentCredits: 'Created by LuxuryDrive Team (Web Programming CS-301)'
     });
