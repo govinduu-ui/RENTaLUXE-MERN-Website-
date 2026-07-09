@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4a5a2e;
+  --color-primary-hover: #3c4c21;
+  --color-on-primary: #ffffff;
+  --color-secondary: #565e74;
+  --color-tertiary: #18283c;
+  --color-background: #f7f9fb;
+  --color-surface: #ffffff;
+  --color-outline: #76786c;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+}
+
+.glass-morphism {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(224, 227, 229, 0.6);
+}
+
+@keyframes slideDown {
+  from { transform: translate(-50%, -100%); opacity: 0; }
+  to { transform: translate(-50%, 24px); opacity: 1; }
+}
+
+.animate-slide-down {
+  animation: slideDown 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
