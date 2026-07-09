@@ -2,14 +2,14 @@
   "name": "rentaluxe-monorepo",
   "private": true,
   "workspaces": [
-    "client",
-    "server"
+    "frontend",
+    "backend"
   ],
   "scripts": {
-    "dev": "npm run dev --workspace=server",
-    "build": "npm run build --workspace=client && npm run build --workspace=server",
-    "start": "npm start --workspace=server",
-    "clean": "rm -rf client/dist server/dist server/server.js",
-    "lint": "tsc --noEmit --project client/tsconfig.json && tsc --noEmit --project server/tsconfig.json"
+    "dev": "npm run dev --workspace=backend",
+    "build": "npm run build --workspace=frontend && npm run build --workspace=backend",
+    "start": "npm start --workspace=backend",
+    "clean": "rm -rf frontend/dist backend/dist backend/server.js",
+    "lint": "tsc --noEmit --project frontend/tsconfig.json && tsc --noEmit --project backend/tsconfig.json"
   }
 }

@@ -344,11 +344,11 @@ async function startServer() {
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',
-      root: path.join(process.cwd(), '../client'),
+      root: path.join(process.cwd(), '../frontend'),
     });
     app.use(vite.middlewares);
   } else {
-    const distPath = path.join(process.cwd(), '../client/dist');
+    const distPath = path.join(process.cwd(), '../frontend/dist');
     app.use(express.static(distPath));
     app.get('*', (_req, res) => {
       res.sendFile(path.join(distPath, 'index.html'));
