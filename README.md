@@ -36,6 +36,4 @@ passwordHash: test123
 Developed by:
 
 Govinda Das
-Hasna Biju
-Sreesharan PN
-Tarun Satish
+
